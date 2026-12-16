@@ -118,12 +118,6 @@ $ active_learning_modules
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prabhudev797&theme=radical&row=1&column=6&margin-w=15&margin-h=15" alt="Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://komarev.com/ghpvc/?username=prabhudev797&label=PROFILE+VIEWS&color=0D1117&style=for-the-badge" alt="Profile Views" />
 </div>
 
